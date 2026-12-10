@@ -225,6 +225,7 @@
       * [Drill Through](scikiq-modules/openapi/dashboard-designer/common-configuration-features/drill-through.md)
       * [Sheets](scikiq-modules/openapi/dashboard-designer/common-configuration-features/sheets.md)
       * [Copy of Drill Through](scikiq-modules/openapi/dashboard-designer/common-configuration-features/copy-of-drill-through.md)
+    * [Arranging Components](scikiq-modules/openapi/dashboard-designer/arranging-components.md)
     * [Creating Dashboard](scikiq-modules/openapi/dashboard-designer/creating-dashboard.md)
     * [Copy of Creating Dashboard](scikiq-modules/openapi/dashboard-designer/copy-of-creating-dashboard.md)
     * [Visualization Charts Overview](scikiq-modules/openapi/dashboard-designer/visualization-charts-overview.md)
