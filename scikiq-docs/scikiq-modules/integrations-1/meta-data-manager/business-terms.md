@@ -25,14 +25,14 @@ By linking business terms to datasets, data elements, and other metadata objects
 
 As part of managing **Business Terms**, you can perform the following tasks:
 
-* **Add Business Terms Individually:** Create and define business terms one at a time.
-* **Add Business Terms in Bulk:** Add multiple business terms simultaneously using bulk upload.
-* **Add Business Terms to Glossary:** Associate business terms with the appropriate glossary for organized management.
-* **Export Business Terms:** Export business terms and their associated metadata for external use or reference.
-* **View Business Term Details:** View the definition, description, and other metadata associated with a business term.
-* **Update Business Terms:** Modify the details of an existing business term.
-* **Share Business Terms:** Share business terms with other users or teams as required.
-* **Delete Business Terms:** Remove business terms that are no longer required.
+* [**Add Business Terms Individually**](business-terms.md#adding-business-terms-individually)**:** Create and define business terms one at a time.
+* [**Add Business Terms in Bulk**](business-terms.md#adding-business-terms-in-bulk)**:** Add multiple business terms simultaneously using bulk upload.
+* [**Add Business Terms to Glossary**](business-terms.md#adding-business-terms-to-a-glossary)**:** Associate business terms with the appropriate glossary for organized management.
+* [**Export Business Terms**](business-terms.md#exporting-business-terms)**:** Export business terms and their associated metadata for external use or reference.
+* [**View Business Term Details**](business-terms.md#viewing-business-term-details)**:** View the definition, description, and other metadata associated with a business term.
+* [**Update Business Terms**](business-terms.md#updating-a-business-term-details)**:** Modify the details of an existing business term.
+* [**Share Business Terms**](business-terms.md#sharing-a-business-term)**:** Share business terms with other users or teams as required.
+* [**Delete Business Terms**](business-terms.md#deleting-a-business-term)**:** Remove business terms that are no longer required.
 
 Click the below tabs to view step-by-step instructions for each of the above mentioned tasks.
 
@@ -50,7 +50,7 @@ This section describes how to navigate to the **Business Terms** page. The follo
 
 2. From the **Meta Data Manager** menu, select **Business Terms.**
 
-<figure><img src="../../../../.gitbook/assets/image (2946).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2946).png" alt=""><figcaption></figcaption></figure>
 
 The **Business Terms** page is displayed.
 {% endtab %}
@@ -69,7 +69,7 @@ _**To filter business terms**_
 1. Navigate to **Business Terms** page.
 2. On the **Business Terms** page, click the **Filter** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2950).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2950).png" alt=""><figcaption></figcaption></figure>
 
 The **Filter Business Terms** section is displayed on the left side of the Business Terms page.
 
@@ -95,7 +95,7 @@ The **Filter Business Terms** section is displayed on the left side of the Busin
 
 4. Click the **Search** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2951).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2951).png" alt=""><figcaption></figcaption></figure>
 
 The required business term is displayed.<br>
 {% endtab %}
@@ -125,7 +125,7 @@ Expand the below panels to view step-by-step instructions:
 
 2. From the **Meta Data Manager** menu, click **Business Terms.**
 
-<figure><img src="../../../../.gitbook/assets/image (60).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (60).png" alt=""><figcaption></figcaption></figure>
 
 The Business Terms page is displayed.
 
@@ -149,7 +149,7 @@ _**To add a business term details**_
 
 1. On the **Business Terms** page, click the **Add Business Term** button on the top right corner.
 
-<figure><img src="../../../../.gitbook/assets/image (3012).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3012).png" alt=""><figcaption></figcaption></figure>
 
 The **Add Business Term** dialogue box is displayed.
 
@@ -157,7 +157,7 @@ The **Add Business Term** dialogue box is displayed.
 
 > <mark style="color:red;">**Note:**</mark> Refer to the below **Field Description** table for  the description of the above mentioned **Add Business Term** dialogue box fields.&#x20;
 
-<figure><img src="../../../../.gitbook/assets/image (2279).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2279).png" alt=""><figcaption></figcaption></figure>
 
 
 
@@ -173,7 +173,7 @@ The **Add Business Term** dialogue box is displayed.
 
 1. After entering the business term details, click the **Physical Schema Mapping** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2280).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2280).png" alt=""><figcaption></figcaption></figure>
 
 The **Physical Schema Mappin**g dialogue box is displayed.
 
@@ -185,12 +185,12 @@ The **Physical Schema Mappin**g dialogue box is displayed.
 > * **Table:** Refers to the **database table** that contains the physical representation of the business term.
 > * **Column:** Refers to the **column within the selected table** that corresponds to the business term.
 
-<figure><img src="../../../../.gitbook/assets/image (2281).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2281).png" alt=""><figcaption></figcaption></figure>
 
 > <mark style="color:red;">**Note:**</mark>&#x20;
 >
-> * If you want to **add** a new mapping row to associate the business term with additional tables or columns, click the ![](<../../../../.gitbook/assets/image (2195).png>)button.
-> * If you want to delete an existing mapping row, click the **Delete**![](<../../../../.gitbook/assets/image (2196).png>)button.
+> * If you want to **add** a new mapping row to associate the business term with additional tables or columns, click the ![](<../../../.gitbook/assets/image (2195).png>)button.
+> * If you want to delete an existing mapping row, click the **Delete**![](<../../../.gitbook/assets/image (2196).png>)button.
 
 
 
@@ -213,7 +213,7 @@ _**To configure approval mapping**_
 1. On the **Business Terms** page, scroll down to **Approval Mapping** section.
 2. In the **Approval Mapping** section, select the **Recommender** and the **Approver.**&#x20;
 
-<figure><img src="../../../../.gitbook/assets/image (2947).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2947).png" alt=""><figcaption></figcaption></figure>
 
 3. T**o add the business term to the Business Term Table**
 
@@ -221,7 +221,7 @@ _**To configure approval mapping**_
 
 The business term is added to the table. See the below example image.
 
-<figure><img src="../../../../.gitbook/assets/image (2948).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2948).png" alt=""><figcaption></figcaption></figure>
 
 > <mark style="color:red;">**Note:**</mark>&#x20;
 >
@@ -232,7 +232,69 @@ The business term is added to the table. See the below example image.
 
 The selected business term is  added and reflected in the Business Terms page. See the below example image.
 
-<figure><img src="../../../../.gitbook/assets/image (2949).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2949).png" alt=""><figcaption></figcaption></figure>
+
+</details>
+
+<details>
+
+<summary><strong>Sending Business Terms for Approval</strong> </summary>
+
+**Overview**
+
+Once a business term has been added, it must be submitted to the designated approver for review and approval. You can **choose to send an individual business term, multiple selected business terms, or all available business terms for approval** in a single submission.&#x20;
+
+**Procedure**
+
+The below step-by-step instructions help you understand how to send business terms for approval:
+
+_**To send business terms for approval**_&#x20;
+
+{% stepper %}
+{% step %}
+**Sending a Single or More Business Terms for Approval**
+
+1. On the **Business Terms** page, select the required business terms.
+
+Once selected, the **Send for Approval** button appears.
+
+2. Click the **Send for Approval** butto&#x6E;**.**&#x20;
+
+<figure><img src="../../../.gitbook/assets/image (3300).png" alt=""><figcaption></figcaption></figure>
+
+The **Send Selected Business Term(s) for Approval** screen is displayed.
+
+3. On the **Send Selected Business Term(s) for Approval** screen, select **Recommender, Approver**, and then click the **Send for Approval** button.
+
+<figure><img src="../../../.gitbook/assets/image (3301).png" alt=""><figcaption></figcaption></figure>
+
+The business term is sent for approval and its status is displayed as **Submitted** in the Business Terms page. See the image below.
+
+<figure><img src="../../../.gitbook/assets/image (3303).png" alt=""><figcaption></figcaption></figure>
+
+Once approved, the business term's status is displayed as **Approved** in the Business Terms page.
+{% endstep %}
+
+{% step %}
+**Sending Business Terms in Bulk for Approval**
+
+1. On the **Business Terms** page, select the **Multi Select Checkbox.**
+
+<figure><img src="../../../.gitbook/assets/image (3308).png" alt=""><figcaption></figcaption></figure>
+
+2. Next, click the **Send for Approval** button.
+
+<figure><img src="../../../.gitbook/assets/image (3309).png" alt=""><figcaption></figcaption></figure>
+
+The **Send Selected Business Term(s) for Approval** screen is displayed.
+
+3. On the **Send Selected Business Term(s) for Approval** screen, select **Recommender, Approver**, and then click the **Send for Approval** button.
+
+<figure><img src="../../../.gitbook/assets/image (3311).png" alt=""><figcaption></figcaption></figure>
+
+All the business terms are sent for approval.
+{% endstep %}
+{% endstepper %}
 
 </details>
 {% endtab %}
@@ -256,19 +318,19 @@ The below step-by-step instructions help you understand how to add the business 
 
 2. From the **Meta Data Manager** menu, click **Business Terms.**
 
-<figure><img src="../../../../.gitbook/assets/image (60).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (60).png" alt=""><figcaption></figcaption></figure>
 
 The Business Terms page is displayed.
 
 3. On the **Business Terms** page, click the **Bulk Upload** tab.
 
-<figure><img src="../../../../.gitbook/assets/image (2952).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2952).png" alt=""><figcaption></figcaption></figure>
 
 The **Bulk Upload Business Terms** screen is displayed.
 
 4. On the **Bulk Upload Business Terms** screen, click **Business Terms.XLSX** to download the Business Terms template.
 
-<figure><img src="../../../../.gitbook/assets/image (2284).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2284).png" alt=""><figcaption></figcaption></figure>
 
 The **Business Terms** template is downloaded.
 
@@ -278,7 +340,7 @@ The **Business Terms** template is downloaded.
 
 See the below example image:
 
-<figure><img src="../../../../.gitbook/assets/image (2198).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2198).png" alt=""><figcaption></figcaption></figure>
 
 > <mark style="color:red;">**Note:**</mark> You can enter as many business terms as required; there is no limit on the number of terms that can be added.
 
@@ -288,13 +350,13 @@ The template is uploaded.&#x20;
 
 6. Review the  template and verify the data before submission.
 
-<figure><img src="../../../../.gitbook/assets/image (2199).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2199).png" alt=""><figcaption></figcaption></figure>
 
 6. Finally, click the **Submit** button.
 
 The business terms are uploaded in bulk and automatically added to the Business Terms list.  See the Business Terms Table.
 
-<figure><img src="../../../../.gitbook/assets/image (2200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2200).png" alt=""><figcaption></figcaption></figure>
 {% endtab %}
 
 {% tab title="Adding Business Terms to a Glossary" %}
@@ -322,17 +384,17 @@ The **Add Glossary** button appears.
 
 B. Click the **Add Glossary** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2954).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2954).png" alt=""><figcaption></figcaption></figure>
 
 The **Glossary** drop-down list is displayed.
 
 2. From the **Glossary** drop-down list, select the required **glossary**, and then click the **Ok** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2203).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2203).png" alt=""><figcaption></figcaption></figure>
 
 The business terms are added to the selected glossary and the **Success** message is displayed. See the below image.
 
-<figure><img src="../../../../.gitbook/assets/image (2955).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2955).png" alt=""><figcaption></figcaption></figure>
 {% endtab %}
 
 {% tab title="Exporting Business Terms" %}
@@ -356,7 +418,7 @@ The **Business Terms** page is displayed.
 
 The **Business Terms** are downloaded in CSV format. See the below image.
 
-<figure><img src="../../../../.gitbook/assets/image (2205).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2205).png" alt=""><figcaption></figcaption></figure>
 {% endtab %}
 
 {% tab title="Viewing Business Term Details" %}
@@ -376,11 +438,11 @@ The **Business Terms** page is displayed.
 
 2. On the **Business Terms** page, click the **View** icon corresponding to the required business term.
 
-<figure><img src="../../../../.gitbook/assets/image (2957).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2957).png" alt=""><figcaption></figcaption></figure>
 
 The **Details** screen is displayed. See the below example image.
 
-<figure><img src="../../../../.gitbook/assets/image (2958).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2958).png" alt=""><figcaption></figcaption></figure>
 {% endtab %}
 
 {% tab title="Viewing Business Term Details and Audit History" %}
@@ -404,13 +466,13 @@ The **Business Terms** page is displayed.
 
 2. On the **Business Terms** page, click the **View** icon corresponding to the required business term.
 
-<figure><img src="../../../../.gitbook/assets/image (2959).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2959).png" alt=""><figcaption></figcaption></figure>
 
 The **Details** screen is displayed.&#x20;
 
 3. Scroll down to view see additional metadata and linked assets.
 
-<figure><img src="../../../../.gitbook/assets/image (2318).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2318).png" alt=""><figcaption></figcaption></figure>
 
 > <mark style="color:red;">**Note:**</mark> The below information provides description for Lineage, Lineage Levels, and Legends in the above image:
 >
@@ -432,7 +494,7 @@ The **Audit History** tab is open.
 3. From the **Users** drop-down box, select the **required user.**
 4. From the **Actions** drop-down box, select the required action choosing from **Updated, Deleted, Restored**, or **Restored Version.**
 
-<figure><img src="../../../../.gitbook/assets/image (2961).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2961).png" alt=""><figcaption></figcaption></figure>
 
 The audit history is displayed.
 
@@ -456,7 +518,7 @@ The **Business Terms** page is displayed.
 
 2. On the **Business Terms** page, click the **Edit** icon corresponding to the required **business term**.
 
-<figure><img src="../../../../.gitbook/assets/image (2962).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2962).png" alt=""><figcaption></figcaption></figure>
 
 The **Edit Business Term** dialogue box is displayed.
 
@@ -467,7 +529,7 @@ The **Edit Business Term** dialogue box is displayed.
 * If you want to make any changes to approval rules, scroll down to the **Approval Rules** section, and make the required changes.
 * Click the **Update** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2968).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2968).png" alt=""><figcaption></figcaption></figure>
 
 The business term is displayed in the **Business Term** table.
 
@@ -475,7 +537,7 @@ The business term is displayed in the **Business Term** table.
 
 * In the **Business Term** table, select the business term, and then click the **Edit** icon corresponding to it.&#x20;
 
-<figure><img src="../../../../.gitbook/assets/image (2971).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2971).png" alt=""><figcaption></figcaption></figure>
 
 The **Business Term Information** section is displayed.
 
@@ -485,7 +547,7 @@ The **Business Terms** notification screen is displayed.
 
 * On the **Business Terms** notification screen, click the **Ok** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2972).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2972).png" alt=""><figcaption></figcaption></figure>
 
 The business term is updated as per the change made.
 {% endtab %}
@@ -505,7 +567,7 @@ The **Business Terms** page is displayed.
 
 2. On the **Business Terms** page, click the **Share** icon corresponding to the required **business term**.
 
-<figure><img src="../../../../.gitbook/assets/image (2964).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2964).png" alt=""><figcaption></figcaption></figure>
 
 The **Resource Permission** dialogue box is displayed with the **Private** option displayed by default.
 
@@ -524,15 +586,15 @@ D.  From the **Role** drop-down box, select **Viewer** or **Contributor**.
 > <mark style="color:red;">**Note:**</mark>&#x20;
 >
 > 1. **Viewers** can view the term and its details, while **Contributors** can view and modify the term, subject to the permissions configured in SCIKIQ.
-> 2. If you to delete the sharing fields, click the **Delete** ![](<../../../../.gitbook/assets/image (2326).png>) button.
+> 2. If you to delete the sharing fields, click the **Delete** ![](<../../../.gitbook/assets/image (2326).png>) button.
 
 D. Click the **Save** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2325).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2325).png" alt=""><figcaption></figcaption></figure>
 
 The business term is shared and the **Permission applied successfully** message is displayed.
 
-<figure><img src="../../../../.gitbook/assets/image (2965).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2965).png" alt=""><figcaption></figcaption></figure>
 {% endtab %}
 
 {% tab title="Deleting a Business Term" %}
@@ -540,25 +602,49 @@ The business term is shared and the **Permission applied successfully** message 
 
 This section describes how to delete a business term. **Deleting a Business Term** removes obsolete, duplicate, or incorrectly created business terms from the Metadata Manager. This helps maintain an accurate, relevant, and well-organized business glossary.
 
+> <mark style="color:red;">**Note:**</mark> As part of deletion, you can delete an individual business term, multiple selected business terms, or bulk delete all available business terms in a single operation.
+
 **Procedure**
 
-The below mentioned step-by-step instructions help you understand how to delete a business term:
+The below mentioned step-by-step instructions help you understand how to delete business terms:
+
+{% stepper %}
+{% step %}
+**Deleting a Single or More Business Terms**
 
 1. Navigate to **Business Terms page** (SCIKIQ Control>>Meta Data Manager>>Business Terms).
 
 The **Business Terms** page is displayed.
 
-2. On the **Business Terms** page, click the **Delete** icon corresponding to the required **business term**.
+2. On the **Business Terms** page, select the business terms, which you want to delete, and click the **Delete Selected** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2966).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3305).png" alt=""><figcaption></figcaption></figure>
 
 The Delete message is displayed.
 
 3. On the **Delete** message, click the **Yes** button.
 
-<figure><img src="../../../../.gitbook/assets/image (2967).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2967).png" alt=""><figcaption></figcaption></figure>
 
-The business term is deleted.
+The business term/s is deleted.
+{% endstep %}
+
+{% step %}
+**Bulk Deleting of Business Terms**
+
+1. On the **Business Terms** page, select the **Multi Select Checkbox** and click the **Delete Selected** button.
+
+<figure><img src="../../../.gitbook/assets/image (3306).png" alt=""><figcaption></figcaption></figure>
+
+The Delete message is displayed.
+
+2. On the **Delete** message, click the **Yes** button.
+
+<figure><img src="../../../.gitbook/assets/image (3307).png" alt=""><figcaption></figcaption></figure>
+
+All the business term are deleted.
+{% endstep %}
+{% endstepper %}
 {% endtab %}
 {% endtabs %}
 
@@ -566,8 +652,8 @@ The business term is deleted.
 
 ### Related Topics
 
-* [**Assets**](../../../integrations/meta-data-manager/assets/)
-* [**Data Dictionary**](../../../integrations/meta-data-manager/data-dictionary/)
-* [**Dataset Metadata**](../../../integrations/meta-data-manager/dataset-metadata/)
-* [**Glossary**](../../../integrations/meta-data-manager/glossary/)
-* [**Table Classification**](../../../integrations/meta-data-manager/table-classification.md)
+* [**Assets**](../../integrations/meta-data-manager/assets/)
+* [**Data Dictionary**](../../integrations/meta-data-manager/data-dictionary/)
+* [**Dataset Metadata**](../../integrations/meta-data-manager/dataset-metadata/)
+* [**Glossary**](../../integrations/meta-data-manager/glossary/)
+* [**Table Classification**](../../integrations/meta-data-manager/table-classification.md)
